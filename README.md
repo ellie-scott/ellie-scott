@@ -69,7 +69,7 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 
 > 📦 113.9 kB Used in GitHub's Storage 
  > 
-> 🏆 510 Contributions in the Year 2026
+> 🏆 518 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -80,20 +80,20 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                457 commits         █████████░░░░░░░░░░░░░░░░   34.78 % 
-🌆 Daytime                777 commits         ███████████████░░░░░░░░░░   59.13 % 
-🌃 Evening                78 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
-🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+🌞 Morning                511 commits         █████████░░░░░░░░░░░░░░░░   36.58 % 
+🌆 Daytime                806 commits         ██████████████░░░░░░░░░░░   57.70 % 
+🌃 Evening                78 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
+🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   158 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Tuesday                  110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
-Wednesday                239 commits         █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
-Thursday                 212 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
-Friday                   573 commits         ███████████░░░░░░░░░░░░░░   43.61 % 
-Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+Monday                   229 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+Tuesday                  111 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Wednesday                242 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
+Thursday                 217 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+Friday                   576 commits         ██████████░░░░░░░░░░░░░░░   41.23 % 
+Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
 Sunday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
@@ -104,11 +104,11 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    6 hrs 2 mins        ███████████████░░░░░░░░░░   60.62 % 
-Python                   1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.93 % 
-HTML                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+Other                    6 hrs 1 min         ███████████████░░░░░░░░░░   60.56 % 
+Python                   1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+HTML                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
 Markdown                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-Shell                    20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+Shell                    20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
 
 🔥 Editors: 
 IntelliJ IDEA            9 hrs 35 mins       ████████████████████████░   96.29 % 
@@ -118,15 +118,15 @@ Copilot CLI              22 mins             █░░░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 58 mins (100.0%)
+⏱ AI Coding Time: 9 hrs 57 mins (100.0%)
 
 ✍️ 242 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 7,347,720 Input Tokens, 490,197 Output Tokens
+🔤 7,174,316 Input Tokens, 488,396 Output Tokens
 
-💵 $46.64 Estimated AI Cost This Week
+💵 $46.21 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 184 AI Prompts
+🧠 28 AI Sessions, 183 AI Prompts
 
 GPT                      200 lines           █████████████████████░░░░   82.30 % 
 Opus                     43 lines            ████░░░░░░░░░░░░░░░░░░░░░   17.70 % 
@@ -134,8 +134,8 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 485 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 487 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 06:45:56 UTC
+ Last Updated on 08/12/2026 01:29:43 UTC
 <!--END_SECTION:waka-->
 
