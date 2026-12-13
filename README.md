@@ -59,9 +59,9 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-96%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-100%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-81%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -126,7 +126,7 @@ Copilot CLI              4 hrs 57 mins       █████░░░░░░�
 
 💵 $103.28 Estimated AI Cost This Week
 
-🧠 69 AI Sessions, 380 AI Prompts
+🧠 68 AI Sessions, 380 AI Prompts
 
 Opus                     242 lines           ████████████░░░░░░░░░░░░░   48.79 % 
 GPT                      222 lines           ███████████░░░░░░░░░░░░░░   44.76 % 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 21:53:59 UTC
+ Last Updated on 13/12/2026 12:12:46 UTC
 <!--END_SECTION:waka-->
 
