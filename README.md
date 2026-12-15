@@ -67,33 +67,33 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 
 **🐱 My GitHub Data** 
 
-> 📦 113.9 kB Used in GitHub's Storage 
+> 📦 114.0 kB Used in GitHub's Storage 
  > 
-> 🏆 541 Contributions in the Year 2026
+> 🏆 557 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 3 Public Repositories 
  > 
-> 🔑 12 Private Repositories 
+> 🔑 13 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                459 commits         █████████░░░░░░░░░░░░░░░░   34.77 % 
-🌆 Daytime                781 commits         ███████████████░░░░░░░░░░   59.17 % 
-🌃 Evening                78 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
-🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+🌞 Morning                436 commits         ████████░░░░░░░░░░░░░░░░░   33.90 % 
+🌆 Daytime                770 commits         ███████████████░░░░░░░░░░   59.88 % 
+🌃 Evening                78 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   150 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-Tuesday                  117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
-Wednesday                245 commits         █████░░░░░░░░░░░░░░░░░░░░   18.56 % 
-Thursday                 209 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
-Friday                   577 commits         ███████████░░░░░░░░░░░░░░   43.71 % 
-Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+Monday                   138 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
+Tuesday                  117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
+Wednesday                245 commits         █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+Thursday                 200 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
+Friday                   564 commits         ███████████░░░░░░░░░░░░░░   43.86 % 
+Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 Sunday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
@@ -104,29 +104,29 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    8 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   33.76 % 
-Java                     8 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.20 % 
-Markdown                 2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
-Python                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-JSP                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Other                    8 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   33.21 % 
+Java                     8 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.47 % 
+Markdown                 2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Python                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
+JSP                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
 
 🔥 Editors: 
-IntelliJ IDEA            20 hrs 33 mins      ████████████████████░░░░░   80.58 % 
-Copilot CLI              4 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
+IntelliJ IDEA            20 hrs 21 mins      ████████████████████░░░░░   80.42 % 
+Copilot CLI              4 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 37 mins (88.63%)
+⏱ AI Coding Time: 22 hrs 24 mins (88.53%)
 
 ✍️ 458 lines written by AI, 173 lines written by hand (72.58% AI-written)
 
-🔤 19,743,456 Input Tokens, 899,838 Output Tokens
+🔤 19,078,941 Input Tokens, 893,684 Output Tokens
 
-💵 $103.28 Estimated AI Cost This Week
+💵 $101.82 Estimated AI Cost This Week
 
-🧠 68 AI Sessions, 380 AI Prompts
+🧠 66 AI Sessions, 380 AI Prompts
 
 Opus                     242 lines           ████████████░░░░░░░░░░░░░   48.79 % 
 GPT                      222 lines           ███████████░░░░░░░░░░░░░░   44.76 % 
@@ -142,11 +142,11 @@ Sonnet                   32 lines            ██░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   8 repos             ███████░░░░░░░░░░░░░░░░░░   29.63 % 
-Shell                    2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-PLSQL                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+Python                   9 repos             ████████░░░░░░░░░░░░░░░░░   32.14 % 
+Shell                    2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+PLSQL                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
 ```
 
 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 07:36:28 UTC
+ Last Updated on 15/12/2026 09:47:54 UTC
 <!--END_SECTION:waka-->
 
