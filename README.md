@@ -67,7 +67,7 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 
 **🐱 My GitHub Data** 
 
-> 📦 114.0 kB Used in GitHub's Storage 
+> 📦 114.1 kB Used in GitHub's Storage 
  > 
 > 🏆 564 Contributions in the Year 2026
  > 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:00:17 UTC
+ Last Updated on 17/12/2026 05:07:04 UTC
 <!--END_SECTION:waka-->
 
