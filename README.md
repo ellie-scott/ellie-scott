@@ -104,29 +104,29 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    3 hrs 20 mins       ███████████░░░░░░░░░░░░░░   42.01 % 
-Markdown                 2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   28.13 % 
-Java                     1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-GitIgnore file           15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+Other                    2 hrs 57 mins       ██████████░░░░░░░░░░░░░░░   39.08 % 
+Markdown                 2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.55 % 
+Java                     1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+GitIgnore file           15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
 
 🔥 Editors: 
-IntelliJ IDEA            4 hrs 44 mins       ███████████████░░░░░░░░░░   59.65 % 
-Copilot CLI              3 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   40.35 % 
+IntelliJ IDEA            4 hrs 22 mins       ██████████████░░░░░░░░░░░   57.92 % 
+Copilot CLI              3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 38 mins (96.33%)
+⏱ AI Coding Time: 7 hrs 15 mins (96.14%)
 
 ✍️ 1,208 lines written by AI, 1 lines written by hand (99.92% AI-written)
 
-🔤 8,469,860 Input Tokens, 254,856 Output Tokens
+🔤 7,827,226 Input Tokens, 253,580 Output Tokens
 
-💵 $36.12 Estimated AI Cost This Week
+💵 $34.54 Estimated AI Cost This Week
 
-🧠 57 AI Sessions, 152 AI Prompts
+🧠 51 AI Sessions, 146 AI Prompts
 
 Sonnet                   1,021 lines         █████████████████████░░░░   84.03 % 
 Opus                     188 lines           ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
@@ -134,7 +134,7 @@ GPT                      6 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.92% of written lines came from AI
-📚 Verbose Prompter — average 4,211 characters per prompt
+📚 Verbose Prompter — average 3,125 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 04:07:44 UTC
+ Last Updated on 20/12/2026 11:54:34 UTC
 <!--END_SECTION:waka-->
 
