@@ -104,15 +104,15 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    2 hrs 57 mins       ██████████░░░░░░░░░░░░░░░   39.08 % 
-Markdown                 2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.55 % 
-Java                     1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+Other                    2 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   38.99 % 
+Markdown                 2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.59 % 
+Java                     1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
 GitIgnore file           15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
 
 🔥 Editors: 
-IntelliJ IDEA            4 hrs 22 mins       ██████████████░░░░░░░░░░░   57.92 % 
-Copilot CLI              3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.08 % 
+IntelliJ IDEA            4 hrs 21 mins       ██████████████░░░░░░░░░░░   57.86 % 
+Copilot CLI              3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.14 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -122,11 +122,11 @@ Copilot CLI              3 hrs 10 mins       ███████████�
 
 ✍️ 1,208 lines written by AI, 1 lines written by hand (99.92% AI-written)
 
-🔤 7,827,226 Input Tokens, 253,580 Output Tokens
+🔤 6,659,226 Input Tokens, 252,393 Output Tokens
 
-💵 $34.54 Estimated AI Cost This Week
+💵 $31.87 Estimated AI Cost This Week
 
-🧠 51 AI Sessions, 146 AI Prompts
+🧠 50 AI Sessions, 146 AI Prompts
 
 Sonnet                   1,021 lines         █████████████████████░░░░   84.03 % 
 Opus                     188 lines           ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 04:35:37 UTC
+ Last Updated on 21/12/2026 14:39:10 UTC
 <!--END_SECTION:waka-->
 
