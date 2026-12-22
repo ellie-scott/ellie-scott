@@ -67,9 +67,9 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 
 **🐱 My GitHub Data** 
 
-> 📦 114.1 kB Used in GitHub's Storage 
+> 📦 114.2 kB Used in GitHub's Storage 
  > 
-> 🏆 596 Contributions in the Year 2026
+> 🏆 633 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -80,20 +80,20 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                462 commits         █████████░░░░░░░░░░░░░░░░   34.40 % 
-🌆 Daytime                800 commits         ███████████████░░░░░░░░░░   59.57 % 
-🌃 Evening                79 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+🌞 Morning                495 commits         ████████░░░░░░░░░░░░░░░░░   33.90 % 
+🌆 Daytime                884 commits         ███████████████░░░░░░░░░░   60.55 % 
+🌃 Evening                79 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+🌙 Night                  2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   140 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Tuesday                  134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
-Wednesday                253 commits         █████░░░░░░░░░░░░░░░░░░░░   18.84 % 
-Thursday                 220 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
-Friday                   574 commits         ███████████░░░░░░░░░░░░░░   42.74 % 
-Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+Monday                   230 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+Tuesday                  134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+Wednesday                253 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+Thursday                 247 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Friday                   574 commits         ██████████░░░░░░░░░░░░░░░   39.32 % 
+Saturday                 22 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 Sunday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
@@ -142,11 +142,11 @@ GPT                      6 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   9 repos             ████████░░░░░░░░░░░░░░░░░   32.14 % 
-Shell                    2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
-PLSQL                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+Python                   10 repos            █████████░░░░░░░░░░░░░░░░   34.48 % 
+Shell                    2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+PLSQL                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 ```
 
 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 14:39:10 UTC
+ Last Updated on 22/12/2026 00:19:06 UTC
 <!--END_SECTION:waka-->
 
