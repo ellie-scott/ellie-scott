@@ -104,39 +104,39 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    2 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   38.99 % 
-Markdown                 2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.59 % 
-Java                     1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
-Python                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-GitIgnore file           15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
+Other                    1 hr 18 mins        ███████████░░░░░░░░░░░░░░   42.36 % 
+Java                     34 mins             █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Python                   32 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
+JSON                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
+GitIgnore file           11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
 
 🔥 Editors: 
-IntelliJ IDEA            4 hrs 21 mins       ██████████████░░░░░░░░░░░   57.86 % 
-Copilot CLI              3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.14 % 
+IntelliJ IDEA            1 hr 46 mins        ██████████████░░░░░░░░░░░   56.98 % 
+Copilot CLI              1 hr 20 mins        ███████████░░░░░░░░░░░░░░   43.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 15 mins (96.14%)
+⏱ AI Coding Time: 2 hrs 55 mins (94.21%)
 
-✍️ 1,208 lines written by AI, 1 lines written by hand (99.92% AI-written)
+✍️ 1,043 lines written by AI, 1 lines written by hand (99.9% AI-written)
 
-🔤 6,659,226 Input Tokens, 252,393 Output Tokens
+🔤 2,845,909 Input Tokens, 68,236 Output Tokens
 
-💵 $31.87 Estimated AI Cost This Week
+💵 $22.47 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 146 AI Prompts
+🧠 24 AI Sessions, 51 AI Prompts
 
-Sonnet                   1,021 lines         █████████████████████░░░░   84.03 % 
-Opus                     188 lines           ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-GPT                      6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Sonnet                   864 lines           ████████████████████░░░░░   81.82 % 
+Opus                     186 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
+GPT                      6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.92% of written lines came from AI
-📚 Verbose Prompter — average 3,125 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.08% of changed lines were hand-edited
+🤖 AI-Driven — 99.9% of written lines came from AI
+📚 Verbose Prompter — average 7,660 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 00:19:06 UTC
+ Last Updated on 22/12/2026 13:48:42 UTC
 <!--END_SECTION:waka-->
 
