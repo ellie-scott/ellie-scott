@@ -63,7 +63,7 @@ Software developer focused on agentic AI, MCP integration, and building pragmati
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-86%20hrs%2049%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -104,39 +104,39 @@ Sunday                   0 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Other                    1 hr 18 mins        ███████████░░░░░░░░░░░░░░   42.36 % 
-Java                     34 mins             █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
-Python                   32 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-JSON                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
-GitIgnore file           11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+Java                     29 mins             █████████████░░░░░░░░░░░░   52.21 % 
+Other                    16 mins             ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+Markdown                 10 mins             █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+SQL                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-IntelliJ IDEA            1 hr 46 mins        ██████████████░░░░░░░░░░░   56.98 % 
-Copilot CLI              1 hr 20 mins        ███████████░░░░░░░░░░░░░░   43.02 % 
+Copilot CLI              30 mins             █████████████░░░░░░░░░░░░   53.26 % 
+IntelliJ IDEA            26 mins             ████████████░░░░░░░░░░░░░   46.74 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 55 mins (94.21%)
+⏱ AI Coding Time: 56 mins (100.0%)
 
-✍️ 1,043 lines written by AI, 1 lines written by hand (99.9% AI-written)
+✍️ 138 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,845,909 Input Tokens, 68,236 Output Tokens
+🔤 1,062,177 Input Tokens, 23,343 Output Tokens
 
-💵 $22.47 Estimated AI Cost This Week
+💵 $17.49 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 51 AI Prompts
+🧠 7 AI Sessions, 12 AI Prompts
 
-Sonnet                   864 lines           ████████████████████░░░░░   81.82 % 
-Opus                     186 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
-GPT                      6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Opus                     145 lines           ██████████████░░░░░░░░░░░   56.86 % 
+Sonnet                   104 lines           ██████████░░░░░░░░░░░░░░░   40.78 % 
+GPT                      6 lines             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.9% of written lines came from AI
-📚 Verbose Prompter — average 7,660 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 11,648 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.1% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -156,6 +156,6 @@ PLSQL                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ellie-scott/ellie-scott/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 05:15:23 UTC
+ Last Updated on 23/12/2026 13:26:05 UTC
 <!--END_SECTION:waka-->
 
